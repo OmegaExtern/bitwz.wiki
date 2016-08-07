@@ -7,3 +7,7 @@ bitwz
 
 ### Help
 - [bitwz on Gitter](https://gitter.im/bitwz/Lobby)
+
+### Downloads
+- [NuGet](https://www.nuget.org/packages/bitwz/)
+- [GitHub](https://github.com/OmegaExtern/bitwz/releases/latest)
